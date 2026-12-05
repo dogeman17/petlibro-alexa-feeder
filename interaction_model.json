@@ -1,0 +1,55 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "cat feeder",
+      "intents": [
+        {
+          "name": "FeedIntent",
+          "slots": [
+            {
+              "name": "rounds",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "samples": [
+            "dispense {rounds} rounds of food",
+            "dispense {rounds} round of food",
+            "dispense {rounds} rounds",
+            "dispense {rounds} round",
+            "dispense {rounds} portions",
+            "dispense {rounds}",
+            "feed {rounds} rounds",
+            "feed the cat {rounds} rounds",
+            "give the cat {rounds} rounds",
+            "give {rounds} rounds of food",
+            "{rounds} rounds",
+            "{rounds}",
+            "dispense food",
+            "feed the cat"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ],
+      "types": []
+    }
+  }
+}
