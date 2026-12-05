@@ -1,0 +1,7 @@
+lambda/config.py
+__pycache__/
+*.pyc
+.env
+*.zip
+*.png
+*.jpg
